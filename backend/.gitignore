@@ -1,8 +1,7 @@
 .DS_Store
-Thumbs.db
 .env
-.env.*
-!.env.example
+.env.backup
+.env.production
 .phpactor.json
 .phpunit.result.cache
 /.fleet
@@ -22,12 +21,5 @@ Thumbs.db
 auth.json
 Homestead.json
 Homestead.yaml
-*.log
-*.sqlite
-*.sqlite3
-*.db
-/defaultdb
-/after('role')
-/change()
-/dropColumn(['role'
-/index()
+npm-debug.log
+yarn-error.log
